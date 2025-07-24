@@ -1,0 +1,9 @@
+a.navbar-brand, a.nav-link {
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+
+a.nav-link:hover {
+  text-decoration: underline;
+}

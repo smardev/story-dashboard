@@ -25,9 +25,30 @@
               "src/assets"
             ],
             "styles": [
-              "src/styles.css"
+              "node_modules/bootstrap/scss/bootstrap.scss",
+              "node_modules/bootstrap-icons/font/bootstrap-icons.css",
+              "node_modules/morris.js/morris.css",
+              "node_modules/c3/c3.min.css",
+              "node_modules/perfect-scrollbar/css/perfect-scrollbar.css",
+              "src/styles.css",
+              "src/assets/css/style.css",
+              "src/assets/css/pages/dashboard1.css",
+              "src/assets/css/colors/default.css"
             ],
-            "scripts": [],
+            "scripts": [
+              "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
+              "node_modules/jquery/dist/jquery.min.js",
+              "src/assets/js/custom.min.js",
+              "src/assets/js/dashboard1.js",
+              "src/assets/js/sidebarmenu.js",
+              "src/assets/js/waves.js",
+              "node_modules/html5shiv/dist/html5shiv.js",
+              "node_modules/respond.js/dest/respond.min.js",
+              "node_modules/morris.js/morris.min.js",
+              "node_modules/c3/c3.min.js",
+              "node_modules/d3/dist/d3.min.js",
+              "node_modules/perfect-scrollbar/dist/perfect-scrollbar.min.js"
+            ],
             "server": "src/main.server.ts",
             "prerender": true,
             "ssr": {

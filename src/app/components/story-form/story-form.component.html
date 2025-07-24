@@ -1,0 +1,28 @@
+<div class="container mt-4">
+  <h2>Add/Edit Story</h2>
+  <form (ngSubmit)="onSubmit()" #storyForm="ngForm">
+    <div class="form-group">
+      <label for="title">Title</label>
+      <input type="text" class="form-control" id="title" required [(ngModel)]="story.title" name="title">
+    </div>
+    <div class="form-group">
+      <label for="pdf_url">PDF URL</label>
+      <input type="text" class="form-control" id="pdf_url" required [(ngModel)]="story.pdf_url" name="pdf_url">
+    </div>
+    <div class="form-group">
+      <label for="cover_image">Cover Image URL</label>
+      <input type="text" class="form-control" id="cover_image" required [(ngModel)]="story.cover_image" name="cover_image">
+    </div>
+    <div class="form-group">
+      <label for="description">Description</label>
+      <textarea class="form-control" id="description" required [(ngModel)]="story.description" name="description"></textarea>
+    </div>
+    <div class="form-group">
+      <label for="category_id">Category</label>
+      <select class="form-control" id="category_id" required [(ngModel)]="story.category_id" name="category_id">
+        <option *ngFor="let category of categories" [value]="category.category_id">{{ category.name }}</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn-primary">Save</button>
+  </form>
+</div>
