@@ -320,6 +320,11 @@
   box-shadow: 0 3px 10px rgba(55, 45, 62, 0.12);
 }
 
+.favorite-button.active {
+  color: #d44d78;
+  background: #fff3f7;
+}
+
 .story-details {
   padding: 10px 12px 12px;
 }
