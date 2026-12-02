@@ -1,0 +1,137 @@
+:host {
+  display: block;
+  flex: 0 0 210px;
+  min-height: 100vh;
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  width: 210px;
+  height: 100vh;
+  background: #fff;
+  border-right: 1px solid #eeeaf2;
+  overflow: hidden;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  margin: 26px 16px 28px;
+  color: #54205e;
+  text-decoration: none;
+}
+
+.brand-mark {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 50px;
+  color: #7a35be;
+}
+
+.brand-mark .bi-stars {
+  position: absolute;
+  top: -2px;
+  font-size: 18px;
+  color: #ca43ca;
+}
+
+.brand-mark .bi-book-half {
+  position: absolute;
+  bottom: 2px;
+  font-size: 38px;
+}
+
+.brand-name {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 9px;
+}
+
+.nav-link,
+.settings-link {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 10px;
+  color: #29222e;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-link i,
+.settings-link i {
+  width: 20px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.nav-link.active,
+.settings-link.active {
+  color: #4d1d5a;
+  background: #e8bef7;
+}
+
+.sidebar-decoration {
+  position: relative;
+  flex: 1;
+  min-height: 180px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.decoration-top {
+  position: absolute;
+  left: 50px;
+  bottom: 74px;
+  color: #75a88a;
+  font-size: 40px;
+  transform: rotate(-20deg);
+}
+
+.shape {
+  position: absolute;
+  border-radius: 80% 20% 70% 30%;
+  background: #dfbef2;
+  opacity: 0.9;
+}
+
+.shape-large {
+  left: 25px;
+  bottom: -52px;
+  width: 150px;
+  height: 150px;
+}
+
+.shape-small {
+  left: -24px;
+  bottom: -32px;
+  width: 105px;
+  height: 105px;
+  background: #b9e6d2;
+}
+
+.settings-link {
+  position: relative;
+  z-index: 1;
+  margin: 0 9px 24px;
+  background: #fafafa;
+}
