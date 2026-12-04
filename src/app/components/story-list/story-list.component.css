@@ -296,11 +296,18 @@
 
 .story-cover {
   position: relative;
-  height: 150px;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
   background: #e8d9ef;
 }
 
-.story-cover img,
+.story-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .continue-cover img {
   width: 100%;
   height: 100%;
