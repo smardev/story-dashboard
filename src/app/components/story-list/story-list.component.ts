@@ -23,32 +23,32 @@ private readonly fallbackStories: Story[] = [
   {
     story_id: 1,
     title: 'Le Lièvre et la Tortue',
-    pdf_url: '#',
-    cover_image: 'assets/images/big/img1.jpg',
+    pdf_url: 'assets/books/lievre-tortue.pdf',
+    cover_image: 'assets/images/covers/lievre-tortue.jpg',
     description: 'Une course pleine de leçons.',
     category_id: 1
   },
   {
     story_id: 2,
     title: 'Ali Baba',
-    pdf_url: '#',
-    cover_image: 'assets/images/big/img1.jpg',
+    pdf_url: 'assets/books/ali-baba.pdf',
+    cover_image: 'assets/images/covers/ali-baba.jpg',
     description: 'Une aventure au pays des Mille et Une Nuits.',
     category_id: 2
   },
   {
     story_id: 3,
     title: 'Les Aventures de Sindbad',
-    pdf_url: '#',
-    cover_image: 'assets/images/big/img1.jpg',
+    pdf_url: 'assets/books/sindbad.pdf',
+    cover_image: 'assets/images/covers/sindbad.jpg',
     description: 'Un voyage extraordinaire en mer.',
     category_id: 3
   },
   {
     story_id: 4,
     title: 'La Reine des Neiges',
-    pdf_url: '#',
-    cover_image: 'assets/images/big/img1.jpg',
+    pdf_url: 'assets/books/reine-des-neiges.pdf',
+    cover_image: 'assets/images/covers/reine-des-neiges.jpg',
     description: 'Une histoire magique pleine de courage.',
     category_id: 2
   }
@@ -112,5 +112,15 @@ constructor(private storyService: StoryService) {}
 
   isFavorite(storyId: number): boolean {
     return this.favoriteIds.has(storyId);
+  }
+
+  showCoverPlaceholder(event: Event): void {
+    const image = event.target;
+    if (!(image instanceof HTMLImageElement)) {
+      return;
+    }
+
+    image.onerror = null;
+    image.src = 'assets/images/covers/cover-placeholder.svg';
   }
 }

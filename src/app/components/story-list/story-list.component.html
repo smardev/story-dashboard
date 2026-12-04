@@ -85,7 +85,11 @@
     <div class="story-grid" *ngIf="filteredStories.length > 0">
       <article class="story-card" *ngFor="let story of filteredStories">
         <div class="story-cover">
-          <img [src]="story.cover_image" [alt]="story.title">
+          <img
+            [src]="story.cover_image"
+            [alt]="'Couverture de ' + story.title"
+            loading="lazy"
+            (error)="showCoverPlaceholder($event)">
           <button
             class="favorite-button"
             [class.active]="isFavorite(story.story_id)"
@@ -123,7 +127,11 @@
 
     <article class="continue-card" *ngIf="stories.length > 0">
       <div class="continue-cover">
-        <img [src]="stories[0].cover_image" [alt]="stories[0].title">
+        <img
+          [src]="stories[0].cover_image"
+          [alt]="'Couverture de ' + stories[0].title"
+          loading="lazy"
+          (error)="showCoverPlaceholder($event)">
       </div>
       <div class="continue-info">
         <h3>Reprendre ma lecture</h3>
